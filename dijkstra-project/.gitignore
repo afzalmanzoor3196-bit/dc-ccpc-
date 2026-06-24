@@ -1,0 +1,39 @@
+# Dependency directories (Sab se badi files jo upload nahi honi chahiye)
+node_modules/
+jspm_packages/
+web_modules/
+
+# Build and Output directories
+build/
+dist/
+.next/
+out/
+bin/
+obj/
+
+# Environment variables (Sensitive data/passwords)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDEs and Editors settings (Aap ke personal editor ki files)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
